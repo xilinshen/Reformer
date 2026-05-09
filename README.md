@@ -5,7 +5,7 @@ Driving interpretation of the regulation machanisms underlying RNA processing
 
 <div align="left">
 <h2> 📋 About <a name="about"></a></h2>
-Here, we introduce a deep learning pipeline to predict protein-RNA binding affinity purely from sequence data. This pipeline consists of <b>Reformer-BC (RNA-protein binding modeling with transformer - binrary classification)</b> to distinguish binding sites from non-binding sites, followed by <b>Reformer</b>, which predicts binding affinity at single-base resolution. The repository contains the trained model, training script, and the scripts for characterizing protein-RNA binding affinity and prioritizing mutations affecting RNA regulation.
+Here, we introduce a deep learning pipeline to predict protein-RNA binding affinity purely from sequence data. This pipeline consists of <b>Reformer-BC (RNA-protein binding modeling with transformer - binary classification)</b> to distinguish binding sites from non-binding sites, followed by <b>Reformer</b>, which predicts binding affinity at single-base resolution. The repository contains the trained model, training script, and the scripts for characterizing protein-RNA binding affinity and prioritizing mutations affecting RNA regulation.
 
 For using the pre-trained model or training models for new RBP targets and cell lines, refer to the installation guide.
 
